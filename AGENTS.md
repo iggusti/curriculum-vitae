@@ -13,16 +13,16 @@ TIDAK ada. Tidak ada package.json, bundler, atau test runner. File statis langsu
 - `index.html`, `404.html` — halaman utama CV dan halaman 404
 - `portfolio/*.html` — halaman detail proyek (clock, keyboard, love-cube, dll.)
 - `assets/css/` — `fonts.css` + `main.css`; CSS per halaman ada di `assets/css/pages/`
-- `assets/js/` — `main.js`; skrip per halaman ada di `assets/js/pages/`
+- `assets/js/` — `main.js` (perilaku halaman utama) + `pwa.js` (registrasi service worker + prompt install); skrip per halaman ada di `assets/js/pages/`
 - `assets/vendor/` — library pihak ketiga (Bootstrap, jQuery, Popper, AOS, Now UI Kit, Font Awesome) — jangan diedit
-- `assets/fonts/`, `assets/images/` — aset statis; gambar dikelompokkan per fungsi (`icons/`, `logos/`, `photos/`, `profile/`, `projects/`, `social/`)
-- `sw.js`, `manifest.json` — service worker dan manifest PWA; `sw.js` harus tetap di root
+- `assets/fonts/`, `assets/images/` — aset statis; gambar dikelompokkan per fungsi (`icons/`, `logos/`, `photos/`, `profile/`, `projects/`, `screenshots/`, `social/`)
+- `sw.js`, `manifest.json` — service worker dan manifest PWA; `sw.js` harus tetap di root dan semua aset situs didaftarkan di `ASSETS`
 - `tools/check-links.js` — pemeriksa referensi lokal yang dijalankan CI
 
 ## Konvensi Kode
 
 - Bootstrap 4 + Now UI Kit + jQuery + AOS untuk animasi
-- Cache-busting: semua asset lokal memakai query `?ver=1.7.1` — naikkan versi saat file asset berubah, termasuk `CACHE` di `sw.js`
+- Cache-busting: semua asset lokal memakai query `?ver=1.8.0` — naikkan versi saat file asset berubah, termasuk `CACHE` di `sw.js`
 
 - Use efficient cache lifetimes to speed up repeat visits to your page. Learn more about caching
 - Avoid forced reflows by querying geometric properties (such as offsetWidth) after styles have been invalidated by a change to the DOM state. This can result in poor performance. Learn more about forced reflows and possible mitigations
@@ -40,6 +40,7 @@ TIDAK ada. Tidak ada package.json, bundler, atau test runner. File statis langsu
 ## Aturan Penting
 
 - JANGAN menghapus atau memindahkan file gambar/JS tanpa menjalankan `node tools/check-links.js` setelahnya
+- Setiap aset baru wajib ditambahkan ke `ASSETS` di `sw.js`; naikkan `CACHE` dan query `?ver=` saat aset berubah
 - `portfolio/love-cube.html` sengaja memakai PNG (bukan webp) — jangan diganti
 - Jangan menambah komentar dalam kode
 - Commit message singkat mengikuti gaya sejarah repo (prefix `fix:`, `perf:`, `docs:`, dst.)

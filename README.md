@@ -9,7 +9,8 @@ Personal CV / portfolio website — https://iggusti.github.io/curriculum-vitae/
 - Navigasi smooth-scroll
 - Portfolio dengan tab kategori (Web Development & Photography)
 - Halaman portfolio terpisah untuk setiap proyek (`portfolio/`)
-- PWA-ready: `manifest.json` + service worker (`sw.js`) untuk akses offline
+- Installable sebagai aplikasi (PWA): manifest lengkap, prompt install, dan Add to Home Screen di iOS
+- Offline penuh: semua halaman, gambar, font, dan CV PDF di-precache oleh service worker
 - Responsive (Bootstrap 4)
 
 ## Tech Stack
@@ -37,7 +38,8 @@ Personal CV / portfolio website — https://iggusti.github.io/curriculum-vitae/
 │   │   ├── main.css           # Stylesheet utama
 │   │   └── pages/             # CSS khusus tiap halaman portfolio
 │   ├── js/
-│   │   ├── main.js            # AOS, smooth-scroll, umur otomatis, service worker
+│   │   ├── main.js            # AOS, smooth-scroll, umur otomatis
+│   │   ├── pwa.js             # Registrasi service worker + prompt install
 │   │   └── pages/             # Skrip khusus tiap halaman portfolio
 │   ├── fonts/                 # Montserrat + Font Awesome (woff2)
 │   ├── images/
@@ -46,6 +48,7 @@ Personal CV / portfolio website — https://iggusti.github.io/curriculum-vitae/
 │   │   ├── photos/            # Foto (hero background, galeri photography)
 │   │   ├── profile/           # Foto profil
 │   │   ├── projects/          # Thumbnail dan aset proyek
+│   │   ├── screenshots/       # Screenshot manifest untuk prompt install
 │   │   └── social/            # Gambar Open Graph / social preview
 │   └── vendor/                # Bootstrap, jQuery, Popper, AOS, Now UI Kit, Font Awesome
 ├── portfolio/                 # Halaman detail portofolio
@@ -68,6 +71,14 @@ python -m http.server 8000
 ```
 
 lalu buka `http://localhost:8000`.
+
+## Memasang Sebagai Aplikasi (PWA)
+
+Service worker hanya aktif lewat HTTPS atau `localhost`, jadi buka situs lewat GitHub Pages atau server lokal di atas.
+
+- **Chrome / Edge / Android**: klik ikon install di address bar atau tombol **Install** yang muncul di pojok kanan bawah.
+- **iOS Safari**: ketuk **Share** lalu **Add to Home Screen**. Panduan yang sama muncul otomatis di halaman.
+- Setelah terpasang, situs terbuka dalam mode standalone dan seluruh halaman tetap bisa diakses tanpa internet.
 
 ## Pemeriksaan
 
@@ -93,7 +104,8 @@ https://iggusti.github.io/curriculum-vitae/
 3. Tambahkan kartu portofolio di section `#portfolio` pada `index.html`
 4. Sertakan thumbnail di `assets/images/projects/` (format `.webp`)
 5. Daftarkan URL halaman baru di `sitemap.xml`
-6. Naikkan versi query `?ver=` pada aset yang berubah dan `CACHE` di `sw.js`
+6. Tambahkan halaman dan aset barunya ke `ASSETS` di `sw.js`
+7. Naikkan versi query `?ver=` pada aset yang berubah dan `CACHE` di `sw.js`
 
 ## Lisensi
 

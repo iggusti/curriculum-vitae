@@ -25,6 +25,63 @@
       "purpose": "maskable"
     }
   ],
+  "screenshots": [
+    {
+      "src": "./assets/images/screenshots/mobile.jpg",
+      "sizes": "780x1688",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "CV, skills, experience, and portfolio in one page"
+    },
+    {
+      "src": "./assets/images/screenshots/desktop.jpg",
+      "sizes": "1280x800",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Desktop view of the CV and portfolio"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Portfolio",
+      "short_name": "Portfolio",
+      "description": "Browse projects and side experiments",
+      "url": "./#portfolio",
+      "icons": [
+        {
+          "src": "./assets/images/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "About me",
+      "short_name": "About",
+      "description": "Profile, skills, and experience",
+      "url": "./#about",
+      "icons": [
+        {
+          "src": "./assets/images/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Download CV",
+      "short_name": "CV (PDF)",
+      "description": "Download the CV as a PDF",
+      "url": "./pdf/iggusti-cv.pdf",
+      "icons": [
+        {
+          "src": "./assets/images/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
