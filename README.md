@@ -9,7 +9,6 @@ Personal CV / portfolio website — https://iggusti.github.io/curriculum-vitae/
 - Navigasi smooth-scroll
 - Portfolio dengan tab kategori (Web Development & Photography)
 - Halaman portfolio terpisah untuk setiap proyek (`portfolio/`)
-- Reader view: mode baca tanpa gangguan dengan toggle **F9**, 3 tema, ukuran teks, dan cetak bersih
 - Installable sebagai aplikasi (PWA): manifest lengkap, prompt install, dan Add to Home Screen di iOS
 - Offline penuh: semua halaman, gambar, font, dan CV PDF di-precache oleh service worker
 - Responsive (Bootstrap 4)
@@ -37,12 +36,10 @@ Personal CV / portfolio website — https://iggusti.github.io/curriculum-vitae/
 │   ├── css/
 │   │   ├── fonts.css          # @font-face Montserrat
 │   │   ├── main.css           # Stylesheet utama
-│   │   ├── reader.css         # Stylesheet mode reader
 │   │   └── pages/             # CSS khusus tiap halaman portfolio
 │   ├── js/
 │   │   ├── main.js            # AOS, smooth-scroll, umur otomatis
 │   │   ├── pwa.js             # Registrasi service worker + prompt install
-│   │   ├── reader.js          # Toggle F9 + kontrol mode reader
 │   │   └── pages/             # Skrip khusus tiap halaman portfolio
 │   ├── fonts/                 # Montserrat + Font Awesome (woff2)
 │   ├── images/
@@ -82,17 +79,6 @@ Service worker hanya aktif lewat HTTPS atau `localhost`, jadi buka situs lewat G
 - **Chrome / Edge / Android**: klik ikon install di address bar atau tombol **Install** yang muncul di pojok kanan bawah.
 - **iOS Safari**: ketuk **Share** lalu **Add to Home Screen**. Panduan yang sama muncul otomatis di halaman.
 - Setelah terpasang, situs terbuka dalam mode standalone dan seluruh halaman tetap bisa diakses tanpa internet.
-
-## Reader View
-
-Tekan **F9** atau klik tombol **Reader** di pojok kanan bawah untuk mengubah halaman yang sedang dibuka menjadi tampilan baca tanpa gangguan. Tidak ada halaman atau tab baru; konten tetap dari halaman saat ini. Berlaku di halaman utama maupun halaman portfolio.
-
-- Ukuran teks: tombol **A− / A+** atau tombol keyboard `+` dan `-`
-- Tema: tombol **Theme** atau `T` (light → sepia → dark)
-- Font: tombol **Font** atau `F` (serif → sans)
-- Cetak bersih: tombol **Print** atau `P`
-- Keluar: tombol **Done**, `Esc`, atau tekan **F9** lagi
-- Preferensi tersimpan di browser
 
 ## Pemeriksaan
 
