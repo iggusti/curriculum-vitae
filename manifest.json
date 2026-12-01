@@ -69,6 +69,19 @@
       ]
     },
     {
+      "name": "Reader view",
+      "short_name": "Reader",
+      "description": "Read the CV without distractions",
+      "url": "./reader.html",
+      "icons": [
+        {
+          "src": "./assets/images/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
       "name": "Download CV",
       "short_name": "CV (PDF)",
       "description": "Download the CV as a PDF",

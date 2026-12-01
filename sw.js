@@ -1,14 +1,16 @@
-const CACHE = 'iggusti-1.8.0';
+const CACHE = 'iggusti-1.9.0';
 
 const ASSETS = [
   './',
   './404.html',
   './index.html',
+  './reader.html',
   './manifest.json',
   './robots.txt',
   './sitemap.xml',
   './assets/css/fonts.css',
   './assets/css/main.css',
+  './assets/css/reader.css',
   './assets/css/pages/aquarium.css',
   './assets/css/pages/bima-sakti.css',
   './assets/css/pages/clock.css',
@@ -82,6 +84,7 @@ const ASSETS = [
   './assets/js/main.js',
   './assets/js/pages/keyboard.js',
   './assets/js/pwa.js',
+  './assets/js/reader.js',
   './assets/vendor/aos.css',
   './assets/vendor/aos.js',
   './assets/vendor/bootstrap.min.css',
