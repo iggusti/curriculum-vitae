@@ -26,6 +26,7 @@
   function showInstall() {
     if (installApp && !isDismissed()) {
       installApp.classList.add('is-visible');
+      document.body.classList.add('install-visible');
     }
   }
 
@@ -33,6 +34,7 @@
     if (installApp) {
       installApp.classList.remove('is-visible');
     }
+    document.body.classList.remove('install-visible');
   }
 
   window.addEventListener('beforeinstallprompt', function (event) {

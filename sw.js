@@ -1,10 +1,9 @@
-const CACHE = 'iggusti-1.9.0';
+const CACHE = 'iggusti-2.0.1';
 
 const ASSETS = [
   './',
   './404.html',
   './index.html',
-  './reader.html',
   './manifest.json',
   './robots.txt',
   './sitemap.xml',
