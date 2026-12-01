@@ -1,4 +1,4 @@
-const CACHE = 'iggusti-1.8.0';
+const CACHE = 'iggusti-1.8.1';
 
 const ASSETS = [
   './',

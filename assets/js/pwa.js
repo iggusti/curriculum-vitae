@@ -11,7 +11,15 @@
   function isDismissed() {
     try {
       var time = Number(window.localStorage.getItem(storageKey));
-      return Boolean(time) && Date.now() - time < 2592000000;
+      if (!time) {
+        return false;
+      }
+      var dismissed = new Date(time);
+      if (isNaN(dismissed.getTime())) {
+        return false;
+      }
+      var nextMonth = new Date(dismissed.getFullYear(), dismissed.getMonth() + 1, 1);
+      return Date.now() < nextMonth.getTime();
     } catch (error) {
       return false;
     }
